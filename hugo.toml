@@ -1,0 +1,35 @@
+baseURL = 'http://localhost:1313/'
+title = 'SasyTeck'
+theme = 'PaperMod'
+defaultContentLanguage = 'it'
+# Usa 'locale' invece di 'languageCode' come suggerito da Hugo
+locale = 'it-IT' 
+
+[params]
+    defaultTheme = "dark"
+    bg = "#0d0e11"
+    fg = "#00ff66"
+    primary = "#00ff66"
+    accent = "#ffffff"
+
+# Definizione delle lingue globali
+[languages]
+  [languages.it]
+    languageName = "Italiano"
+    weight = 1
+  [languages.en]
+    languageName = "English"
+    weight = 2
+  [languages.es]
+    languageName = "Español"
+    weight = 3
+  [languages.fr]
+    languageName = "Français"
+    weight = 4
+  [languages.de]
+    languageName = "Deutsch"
+    weight = 5
+  [languages.zh]
+    languageName = "中文"
+    weight = 6
+

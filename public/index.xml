@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Sportello di Assistenza Informatica Aperto: Manifesto e Documentazione Operativa on Supporto Tecnico Gratuito</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content in Sportello di Assistenza Informatica Aperto: Manifesto e Documentazione Operativa on Supporto Tecnico Gratuito</description>
+    <generator>Hugo</generator>
+    <language>it</language>
+    <lastBuildDate>Wed, 20 May 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Informativa sulla Privacy e Trasparenza</title>
+      <link>http://localhost:1313/privacy/</link>
+      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/privacy/</guid>
+      <description>&lt;p&gt;La trasparenza e la tutela dei visitatori sono i pilastri della nostra piattaforma. Questo spazio digitale è stato progettato seguendo i più alti standard di riservatezza e conformità informatica.&lt;/p&gt;
+&lt;h3 id=&#34;infrastruttura-certificata&#34;&gt;Infrastruttura Certificata&lt;/h3&gt;
+&lt;p&gt;Il sito è integrato con l&amp;rsquo;infrastruttura globale &lt;strong&gt;Cloudflare&lt;/strong&gt;, garantendo una navigazione veloce, stabile, sicura e conforme ai moderni protocolli di rete (TLS 1.3).&lt;/p&gt;
+&lt;h3 id=&#34;nessun-tracciamento&#34;&gt;Nessun Tracciamento&lt;/h3&gt;
+&lt;p&gt;Non utilizziamo cookie di profilazione, pixel pubblicitari o strumenti di tracciamento dei dati personali. La tua presenza sul sito è completamente anonima.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
